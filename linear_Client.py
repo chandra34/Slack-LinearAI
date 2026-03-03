@@ -60,7 +60,6 @@ def get_top_linear_tasks(client: LinearClient):
 #         projectId=project_id 
 #     )
 #     new_issue = await asyncio.to_thread(client.issues.create, issue_input)
-#     return new_issue
 
 async def create_linear_task(client: LinearClient, title: str):
     team_id = await asyncio.to_thread(client.teams.get_id_by_name, LINEAR_TEAM_NAME)
